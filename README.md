@@ -12,6 +12,11 @@ Please read the [contribution guidelines](contributing.md) to contribute.
 * [OpenBazaar](https://openbazaar.org/) - Marketplace, with store fronts and moderators.
 * [P2Pool](https://github.com/p2pool/p2pool) - Bitcoin mining pool.
 
+### Decentralized Exchanges
+
+* [Haveno](https://haveno.exchange) - Non-custodial, decentralized XMR exchange. Fork of Bisq, uses 2-of-3 multisig escrow for fiat↔XMR trades. No KYC. Active instances: RetosSwap, DawnSwap.
+* [Bisq](https://bisq.network) - Decentralized BTC exchange with privacy focus.
+
 ### Anonymity and Proxies
 
 * [DarkWallet](https://www.darkwallet.is/) - Bitcoin wallet using stealth addresses and coinjoin for anonymity.
