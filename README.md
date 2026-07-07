@@ -41,6 +41,10 @@ Please read the [contribution guidelines](contributing.md) to contribute.
 * [WebRTC](https://en.wikipedia.org/wiki/WebRTC) - W3C drafted standard for browser-to-browser data transfer.
 * [ZeroNet](https://zeronet.io/) - P2P web applications, based on bittorrent.
 
+### Games and Lotteries
+
+* [Block Lottos](https://blocklottos.com/games) - Polygon and Base blockchain lottery games with wallet-signed ticket transactions, public draw data, and OpenAPI routes for agents and integrations.
+
 ### Alt-Coin Platforms
 
 * [BitShares](https://bitshares.org) - Financial platform, using BitAssets.
